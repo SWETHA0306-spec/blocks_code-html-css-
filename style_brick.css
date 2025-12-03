@@ -1,0 +1,91 @@
+.grid{
+    display:grid;
+    margin:100px;
+    grid-template-columns: repeat(6, 50px);
+    grid-template-rows:repeat(5,50px);
+    gap:3px;  
+}
+
+.item1{
+    border:10px solid red;
+    background-color:red;
+    grid-row:span 2;
+}
+.item2{
+    border:10px solid rgb(137, 3, 239);
+    background-color:rgb(137, 3, 239);
+}
+.item3{
+    border:10px solid red;
+    background-color:red;
+    grid-column:span 2;
+}
+.item4{
+    border:10px solid #1500ff;
+    background-color:#1500ff;
+}
+.item6{
+    border:10px solid rgb(247, 222, 3);
+    background-color:rgb(247, 222, 3);
+    grid-row:span 2;
+}
+
+.item9{
+    border:10px solid rgb(247, 222, 3);
+    background-color:rgb(247, 222, 3);
+    grid-row:span 2;
+}
+
+
+.item11{
+    border:10px solid rgb(137, 3, 239);
+    background-color:rgb(137, 3, 239);
+}
+
+.item15{
+    border:10px solid rgb(247, 222, 3);
+    background-color:rgb(247, 222, 3);
+    grid-row:span 2;
+}
+
+.item16{
+    border:10px solid #1500ff;
+    background-color:#1500ff;
+}
+.item17{
+    border:10px solid rgb(137, 3, 239);
+    background-color:rgb(137, 3, 239);
+}
+.item18{
+    border:10px solid red;
+    background-color:red;
+    grid-column:span 2;
+}
+
+.item20{
+    border:10px solid rgb(137, 3, 239);
+    background-color:rgb(137, 3, 239);
+}
+.item21{
+    border:10px solid rgb(247, 222, 3);
+    background-color:rgb(247, 222, 3);
+    grid-column:span 2;
+}
+.item22{
+    border:10px solid rgb(137, 3, 239);
+    background-color:rgb(137, 3, 239);
+}
+
+.item23{
+    border:10px solid #1500ff;
+    background-color:#1500ff;
+}
+
+
+
+
+
+
+
+
+
